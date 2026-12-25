@@ -23,6 +23,7 @@
 - **Queues transfers.** Drop more files on a running transfer, choose where they go, and they wait their turn.
 - **Asks about existing files.** Keep both, replace or skip.
 - **Pauses, stops and tries again** when you say so.
+- **Updates itself.** When a new version is out, press **Update**. It replaces the old one in the same place.
 - **Stays light.** One file of about 3 MB, and no processor use while idle.
 - **Fits your PC.** Light and dark themes, keyboard control and screen reader support.
 
@@ -55,7 +56,16 @@ There is no installer, and it doesn't need administrator rights.
 | --- | --- |
 | Theme | Auto follows Windows. Or choose Light or Dark. |
 | Show in right-click menu | Adds **Send with FlareFiles**. On Windows 11 it is under **Show more options**. |
+| Check for updates | Looks for a new version at most once a day. **Check Now** looks right away. |
 | Turn on at startup | Starts FlareFiles in the system tray when you sign in. Closing the window keeps it there. To quit, right-click the tray icon. |
+
+## Updates
+
+FlareFiles asks this page whether there is a newer version. It sends nothing about you or your files, though GitHub sees your internet address, as with any website. You can turn this off in Settings.
+
+An update is installed only if it carries the FlareFiles signature, and never during a transfer. If the new version can't start, the old one is put back.
+
+**Version 2.0.0 can't update itself.** Quit it, then replace `FlareFiles.exe` with the new one. Your settings stay.
 
 ## How your files are protected
 
